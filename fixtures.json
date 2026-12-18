@@ -1,0 +1,42 @@
+[
+  {
+    "currency": "CAD",
+    "status": "needs_confirmation",
+    "flags": [
+      {
+        "code": "quantity",
+        "message": "Confirm how many pieces the quoted unit price covers."
+      },
+      {
+        "code": "tolerance",
+        "message": "Confirm whether the shop can ship or bill a different quantity."
+      },
+      {
+        "code": "shipping",
+        "message": "Freight is still open. Ask for a firm delivery charge."
+      },
+      {
+        "code": "extras",
+        "message": "Check for rush, packing and other fees."
+      },
+      {
+        "code": "destination",
+        "message": "Enter a destination so the shop can confirm delivery."
+      },
+      {
+        "code": "ship_too_late",
+        "message": "The stated ship date leaves no transit time before the deadline. Confirm an earlier dispatch or pickup."
+      },
+      {
+        "code": "arrival",
+        "message": "A ship date does not guarantee arrival. Get a confirmed delivery date."
+      },
+      {
+        "code": "review",
+        "message": "Check the product, amounts and dates against the latest written quote."
+      }
+    ],
+    "knownCents": 100000,
+    "deliveredCents": null
+  }
+]
